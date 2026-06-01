@@ -1,0 +1,73 @@
+.tabs__item {
+  display: none;
+
+  &_active {
+    display: block;
+  }
+}
+
+.tabs {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  flex-direction: column;
+}
+
+.tabs__buttons {
+  list-style-type: none;
+  display: flex;
+  padding: 0;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 32px;
+  border-bottom: 1px solid $color-border;
+  width: 100%;
+  .tabs__btn {
+    padding: 0 0 20px 0;
+    position: relative;
+    font-size: calc(16px + (22 - 16) * ((100vw - 1199px) / (1920 - 1199)));
+    margin-right: 40px;
+    font-family: $font-family_medium;
+    cursor: pointer;
+    &:after {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      width: 1px;
+      background-color: $color-red;
+      height: 3px;
+      content: '';
+      transition: all 0.3s;
+      opacity: 0;
+    }
+    &:hover {
+      &:after {
+        width: 100%;
+        transition: all 0.3s;
+        opacity: 1;
+      }
+    }
+  }
+}
+
+.tabs__item, .tabs__content {
+  width: 100%;
+}
+
+.tabs__btn_active {
+  color: $color-red;
+  &:after {
+    width: 100% !important;
+    transition: all 0.3s !important;
+    opacity: 1 !important;
+  }
+}
+
+.tabs__item {
+  position: relative;
+  width: 100%;
+  img {
+    width: 100%;
+  }
+}

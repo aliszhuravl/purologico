@@ -1,0 +1,205 @@
+// блок кейсов
+
+.page-inner h1 {
+  line-height: 1;
+  margin-top: 24px;
+}
+
+.cases_container {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: flex-start;
+  &__item {
+    width: calc(50% - 10px);
+    margin-right: 20px;
+    text-decoration: none;
+    margin-bottom: 32px;
+    .case_img {
+      width: 100%;
+      margin-bottom: 16px;
+      &__slide {
+        width: 100%;
+        height: 55vh;
+        overflow: hidden;
+        border-radius: 20px;
+        img {
+          width: 100%;
+          height: 100%;
+          display: block;
+          object-fit: cover;
+          transform: scale(1);
+          transition: all 0.2s;
+        }
+      }
+    }
+    .case-title {
+      padding: 0 12px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: $color-black;
+      text-decoration: none;
+      .case-name {
+        font-size: calc(18px + (24 - 18) * ((100vw - 1199px) / (1920 - 1199)));
+        font-family: $font-family_medium;
+      }
+    }
+    &:nth-child(2n) {
+      margin-right: 0;
+    }
+    &:hover {
+      img {
+        transform: scale(1.01);
+        transition: all 0.2s;
+      }
+
+    }
+  }
+}
+
+.more {
+  width: 100%;
+  padding: 32px 20px 24px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 60px;
+  color: $color-black;
+  text-decoration: none;
+  transition: all 0.2s;
+  border-bottom: 1px solid $color-border;
+  margin-top: 20px;
+  p {
+    font-family: $font-family_deco;
+    font-size: 40px;
+    transition: all 0.2s;
+  }
+  &:hover {
+    p {
+      color: $color-red;
+      transition: all 0.2s;
+    }
+  }
+}
+
+.about-case {
+  width: 100%;
+  p {
+    max-width: 800px;
+    font-size: calc(14px + (20 - 14) * ((100vw - 1199px) / (1920 - 1199)));
+  }
+  .link {
+    margin: 12px 0;
+    font-size: calc(20px + (28 - 20) * ((100vw - 1199px) / (1920 - 1199)));
+    color: $color-red;
+    &:hover {
+      color: $color-black;
+    }
+  }
+  .info {
+    margin-top: 32px;
+    p {
+      margin-bottom: 12px;
+      font-size: calc(16px + (20 - 16) * ((100vw - 1199px) / (1920 - 1199)));
+      span {
+        margin-right: 12px;
+        font-family: $font-family_medium;
+      }
+    }
+  }
+}
+
+.case_images {
+  margin-top: 40px;
+  width: 100%;
+  img {
+    width: 100%;
+  }
+}
+
+.cases-item {
+  margin-bottom: 0;
+}
+
+.projects_list {
+  width: 100%;
+  &__element {
+    z-index: 2;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 12px;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    color: $color-black;
+    text-decoration: none;
+    &:after {
+      position: absolute;
+      content: '';
+      background-color: #FFFDFA;
+      width: 100%;
+      height: 100%;
+      left: 0;
+      top: 0;
+      transition: all 0.3s ease-in-out;
+      transform: translateY(-100%);
+      opacity: 0;
+      z-index: 0;
+    }
+    &:hover {
+      &:after {
+        transition: all 0.3s;
+        transform: translateY(0%);
+        opacity: 1;
+        z-index: 0;
+      }
+    }
+      &_img {
+        z-index: 1;
+        width: 45%;
+        border-radius: 20px;
+        overflow: hidden;
+        margin-right: 60px;
+        min-width: 500px;
+        img {
+          width: 100%;
+          height: 100%;
+          display: block;
+          object-fit: cover;
+          transform: scale(1);
+          transition: all 0.2s;
+        }
+      }
+    &_info {
+      z-index: 1;
+      width: calc(100% - 500px);
+      .case-name {
+        font-size: calc(32px + (40 - 32) * ((100vw - 1199px) / (1920 - 1199)));
+        line-height: 1;
+        margin-bottom: 12px;
+      }
+      .light {
+        font-family: $font-family_light;
+        max-width: 70%;
+      }
+      .case-theme {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+         p.light {
+           opacity: 1;
+           font-family: $font-family;
+           font-size: calc(15px + (20 - 15) * ((100vw - 1199px) / (1920 - 1199)));
+         }
+         .dot {
+           margin: 0 6px;
+         }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+$(document).ready(function(){
+    if($('.gb_animate').length) {
+        $('.gb_animate').viewportChecker({
+            classToAdd: 'visible animated fadeIn',
+            offset: 10
+        });
+        $('.gs_animate').viewportChecker({
+            classToAdd: 'visible animated fadeIn',
+            offset: 200
+        });
+        $('.gl_animate').viewportChecker({
+            classToAdd: 'visible animated fadeInLeft',
+            offset: 200
+        });
+    }
+});

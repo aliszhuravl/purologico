@@ -1,0 +1,172 @@
+@font-face {
+  font-family: "MontserratLight";
+  src: url("../fonts/Montserrat/Montserrat-Light.eot");
+  src: url("../fonts/Montserrat/Montserrat-Light.eot?#iefix")format("embedded-opentype"),
+  url("../fonts/Montserrat/Montserrat-Light.woff") format("woff"),
+  url("../fonts/Montserrat/Montserrat-Light.ttf") format("truetype");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/Montserrat/Montserrat-Regular.eot");
+  src: url("../fonts/Montserrat/Montserrat-Regular.eot?#iefix") format("embedded-opentype"),
+  url("../fonts/Montserrat/Montserrat-Regular.woff") format("woff"),
+  url("../fonts/Montserrat/Montserrat-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "MontserratMedium";
+  src: url("../fonts/Montserrat/Montserrat-Medium.eot");
+  src: url("../fonts/Montserrat/Montserrat-Medium.eot?#iefix")format("embedded-opentype"),
+  url("../fonts/Montserrat/Montserrat-Medium.woff") format("woff"),
+  url("../fonts/Montserrat/Montserrat-Medium.ttf") format("truetype");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "Montserrat-SemiBold";
+  src: url("../fonts/Montserrat/Montserrat-SemiBold.eot");
+  src: url("../fonts/Montserrat/Montserrat-SemiBold.eot?#iefix")format("embedded-opentype"),
+  url("../fonts/Montserrat/Montserrat-SemiBold.woff") format("woff"),
+  url("../fonts/Montserrat/Montserrat-SemiBold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: 'MontserratItalic';
+  src: url("../fonts/Montserrat/Montserrat-Italic.eot");
+  src: url("../fonts/Montserrat/Montserrat-Italic.eot?#iefix")format("embedded-opentype"),
+  url("../fonts/Montserrat/Montserrat-Italic.woff") format("woff"),
+  url("../fonts/Montserrat/Montserrat-Italic.woff2") format("woff2"),
+  url('../fonts/Montserrat/Montserrat-Italic.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'MontserratMediumItalic';
+  src: url("../fonts/Montserrat/Montserrat-MediumItalic.eot");
+  src: url("../fonts/Montserrat/Montserrat-MediumItalic.eot?#iefix")format("embedded-opentype"),
+  url("../fonts/Montserrat/Montserrat-MediumItalic.woff") format("woff"),
+  url('../fonts/Montserrat/Montserrat-MediumItalic.ttf') format('truetype');
+  font-weight:normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'MontserratLightItalic';
+  src: url("../fonts/Montserrat/Montserrat-LightItalic.eot");
+  src: url("../fonts/Montserrat/Montserrat-LightItalic.eot?#iefix")format("embedded-opentype"),
+  url("../fonts/Montserrat/Montserrat-LightItalic.woff") format("woff"),
+  url('../fonts/Montserrat/Montserrat-LightItalic.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+// deco font
+
+@font-face {
+  font-family: 'kudryashev-headline';
+  src: url('../fonts/Kudryashev/kudryashev-headline-sans.ttf') format('truetype'),
+  url("../fonts/Kudryashev/KudryashevHeadline.woff") format("woff"),
+  url("../fonts/Kudryashev/kudryashevHeadline.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+// aktiv
+
+@font-face {
+  font-family: 'Aktiv_Light';
+  src: url('../fonts/Aktiv/AktivGroteskCorp-Light.ttf') format('truetype');
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: 'Aktiv';
+  src: url('../fonts/Aktiv/AktivGroteskCorp-Regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: 'Aktiv_Medium';
+  src: url('../fonts/Golos/AktivGroteskCorp-Medium.ttf') format('truetype');
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: 'Aktiv_Bold';
+  src: url('../fonts/Aktiv/AktivGroteskCorp-Bold.ttf') format('truetype');
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: 'Aktiv_Italic';
+  src: url('../fonts/Aktiv/AktivGroteskCorp-Italic.ttf') format('truetype');
+  font-style: normal;
+  font-weight: normal;
+}
+
+
+//icons
+
+@font-face {
+  font-family: 'icomoon';
+  src:  url('../fonts/icomoon/icomoon.eot?42uoio');
+  src:  url('../fonts/icomoon/icomoon.eot?42uoio#iefix') format('embedded-opentype'),
+  url('../fonts/icomoon/icomoon.ttf?42uoio') format('truetype'),
+  url('../fonts/icomoon/icomoon.woff?42uoio') format('woff'),
+  url('../fonts/icomoon/icomoon.svg?42uoio#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+.icon-vk:before {
+  content: "\e905";
+  color: #fff;
+}
+
+.icon-tg:before {
+  content: "\e904";
+  color: #fff;
+}
+
+.icon-max:before {
+  content: "\e900";
+  color: #fff;
+}
+
+.icon-arrow:before {
+  content: "\e902";
+  color: $color-black;
+}
+

@@ -1,0 +1,80 @@
+body.change_theme {
+  background-color: $color-dark;
+  //.btn {
+  //  border-color: $color-violet;
+  //  color: $color-violet;
+  //}
+  //.btn_red {
+  //  background-color: $color-violet;
+  //  border-color: $color-violet;
+  //  color: #fff;
+  //}
+  //.red, .header__inner .menu .link_bold, .num, .tabs__btn_active, .services .service__item .price p {
+  //  color: $color-violet;
+  //}
+  //.header__inner .menu .menu_horizontal .list li:after, .contact-button, .tabs__buttons .tabs__btn:after {
+  //  background-color: $color-violet;
+  //}
+  //
+  //.link, .footer__inner .left .list li a {
+  //  &:hover, &:focus {
+  //    color: $color-violet;
+  //  }
+  //}
+  //
+  //.more {
+  //  &:hover, &:focus {
+  //    p {
+  //      color: $color-violet;
+  //    }
+  //  }
+  //}
+  .page-main .hero_block__container .hero h1, h2, .block-num, .about .right .big, .about .right .simple-text, .light, .process_tile__item .big, .tabs__buttons .tabs__btn, .services .service__item .text .name, .services .service__item .text .descr {
+    color: #E6E2E2;
+  }
+  .more {
+    color: #E6E2E2;
+  }
+  .header__inner .menu .menu_horizontal .list li .link_menu {
+    color: #E6E2E2;
+  }
+
+  .services .service__item, .tabs__buttons, .more {
+    border-color: #343434;
+  }
+
+  .divider {
+    background-color: #343434;
+  }
+
+  .logo {
+    svg {
+      path {
+        fill: #fff;
+      }
+      .star {
+        fill: $color-red;
+      }
+    }
+  }
+
+  .page-main .hero_block__container .hero .main_text__inner p, .cases_container__item .case-title .case-name, .footer__inner .right .social a.link, .footer__inner .right .social a.nav__link, .footer__inner .right .cr {
+    color: #fff;
+    opacity: 0.6;
+  }
+
+  .footer {
+    border-color: #343434;
+  }
+
+  .footer__inner .left .list li a {
+    color: #fff;
+  }
+
+  .footer__inner .link_violet {
+    color: $color-red;
+  }
+  .header_sticky {
+    background-color: #1e1e1e;
+  }
+}
