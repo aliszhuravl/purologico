@@ -2501,6 +2501,21 @@ li.animated-button.thar-three:before {
 	filter: brightness(6.5);
 }
 
+.blog_list .projects_list__element_info .case-name {
+	font-size: calc(22px + 2 * (100vw - 1199px) / 721);
+	margin-bottom: 20px;
+}
+
+.blog_list .projects_list__element_info .case-theme {
+	margin-bottom: 12px;
+}
+
+.blog_list .projects_list__element_info .case-theme p.light {
+	font-family: 'Montserrat', 'Arial', serif;
+	font-size: calc(14px + 4 * (100vw - 1199px) / 721);
+	opacity: .8;
+}
+
 .link,
 .nav__link {
 	display: inline-block;
@@ -3785,6 +3800,65 @@ body.change_theme .header_sticky {
 	transform: translateY(-2%);
 }
 
+.page-article h1 {
+	font-size: 60px;
+}
+
+.page-article .article-img {
+	width: 100%;
+}
+
+.page-article .article-img img {
+	width: 100%;
+	-o-object-fit: cover;
+	object-fit: cover;
+}
+
+.article {
+	padding: 0 120px;
+}
+
+.article p {
+	font-size: calc(22px + 2 * (100vw - 1199px) / 721);
+	font-weight: normal;
+	margin-bottom: 12px;
+}
+
+.article h2 {
+	font-size: 48px;
+	line-height: 1.1;
+	margin: 40px 0 20px 0;
+}
+
+.article h3 {
+	font-size: 40px;
+	line-height: 1.1;
+	margin: 40px 0 20px 0;
+}
+
+.article ul {
+	margin-bottom: 20px;
+	padding-left: 32px;
+	list-style-type: none;
+}
+
+.article ul li {
+	font-size: calc(22px + 2 * (100vw - 1199px) / 721);
+	position: relative;
+	margin-bottom: 8px;
+}
+
+.article ul li:before {
+	position: absolute;
+	top: .8rem;
+	left: -32px;
+	width: 18px;
+	height: 3px;
+	margin: 0 16px 0 0;
+	content: '';
+	background-color: #3a66eb;
+}
+
 .clearfix:before,
 .clearfix:after {
 	display: table;
@@ -4099,6 +4173,10 @@ body.change_theme .header_sticky {
 
 .header__inner .menu .link_bold {
 	font-size: 26px;
+}
+
+.article {
+	padding: 0 20%;
 }
 
 }
@@ -5234,6 +5312,22 @@ li:last-child {
 	justify-content: flex-start;
 }
 
+.article {
+	padding: 0;
+}
+
+.page-article h1 {
+	font-size: 48px;
+}
+
+.article h3 {
+	font-size: 32px;
+}
+
+.article h2 {
+	font-size: 38px;
+}
+
 }
 
 @media (max-width: 640px) {
@@ -6310,6 +6404,37 @@ li:last-child {
 .cta-block .right .btn:first-child {
 	margin-right: 0;
 	margin-bottom: 14px;
+}
+
+.blog_list .projects_list__element_info .case-name {
+	font-size: 16px;
+	line-height: 1.3;
+	margin-bottom: 8px;
+}
+
+.article {
+	padding: 0;
+}
+
+.article p {
+	font-size: 17px;
+}
+
+.article ul li {
+	font-size: 17px;
+}
+
+.page-article h1 {
+	font-size: 36px !important;
+}
+
+.article h3 {
+	font-family: 'MontserratMedium', 'Arial', serif;
+	font-size: 20px;
+}
+
+.article h2 {
+	font-size: 28px;
 }
 
 }

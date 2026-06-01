@@ -445,3 +445,18 @@ li.animated-button.thar-three:before {
 .cta-block .page__item_title .left img {
   filter: brightness(6.5);
 }
+
+.blog_list {
+  .projects_list__element_info .case-name {
+    font-size: calc(22px + (24 - 22) * ((100vw - 1199px) / (1920 - 1199)));
+    margin-bottom: 20px;
+  }
+  .projects_list__element_info .case-theme {
+    margin-bottom: 12px;
+    p.light {
+      opacity: 0.8;
+      font-family: $font-family;
+      font-size: calc(14px + (18 - 14) * ((100vw - 1199px) / (1920 - 1199)));
+    }
+  }
+}
