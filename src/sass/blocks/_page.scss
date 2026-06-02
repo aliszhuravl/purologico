@@ -413,6 +413,7 @@
     h1 {
       line-height: 1;
       margin-bottom: 0;
+      margin-top: 12px;
     }
     .cta {
       margin-bottom: 8px;
@@ -421,6 +422,7 @@
   h1 {
     text-transform: none;
     margin-bottom: 0;
+    font-size: calc(54px + (80 - 54) * ((100vw - 1199px) / (1920 - 1199)));
   }
 }
 
